@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Social Media Command Center</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one narrow reading column, small app header, plain legal text */
+:root{--bg:#f6f7f9;--surface:#ffffff;--fg:#1b2027;--muted:#5b6573;--line:#dde1e7;--accent:#2f5fd0;
+--display:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151a;--surface:#191d23;--fg:#e7eaee;--muted:#9aa3ae;--line:#2b313a;--accent:#8fb0ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151a;--surface:#191d23;--fg:#e7eaee;--muted:#9aa3ae;--line:#2b313a;--accent:#8fb0ff;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.65;
+padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px}
+main{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+.app{font-family:var(--display);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:600;font-size:2.1rem;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.1rem;margin:8px 0 0}
+p,ul{margin:0}ul{padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.meta{color:var(--muted);font-size:14px}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+code{font-size:.9em;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+footer{border-top:1px solid var(--line);padding-top:16px;margin-top:12px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.mail{user-select:all}
+</style>
+</head>
+<body>
+<main>
+<div class="app">Personal desktop tool</div>
+<h1>Social Media Command Center</h1>
+<p>Social Media Command Center is a personal desktop tool. Mahmoud Abdelaziz uses it to plan, review and manage videos for their own YouTube, TikTok and Instagram accounts.</p>
+<p>It runs only on its owner's Windows PC. It isn't sold, offered or open to anyone else.</p>
+<h2>What it does with TikTok</h2>
+<ul>
+<li>Signs in with TikTok Login Kit for Desktop, using the owner's own TikTok account.</li>
+<li>Reads basic profile details (display name and avatar) to confirm the right account is connected.</li>
+<li>Sends a finished Short to the owner's TikTok inbox as a draft. The owner then edits and posts it in the TikTok app. The tool never posts anything publicly on its own.</li>
+</ul>
+<footer>
+<a href="terms.html" >Terms of Service</a>
+<a href="privacy.html" >Privacy Policy</a>
+<span>Contact: <span class="mail">mahmoud.abdulaziz221@gmail.com</span></span>
+</footer>
+</main>
+</body>
+</html>
